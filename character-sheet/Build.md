@@ -5,6 +5,9 @@ Armor Training:
 - heavy (Forge)
 - shields (Cleric)
 
+Weapons:
+- Simple (Cleric)
+
 Proficiencies:
 - Insight (Magic Initiate)
 - Religion (Magic Initiate)

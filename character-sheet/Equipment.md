@@ -5,23 +5,21 @@ hammer: 1
 ---
 # Armor / Weapons
 
-`INPUT[toggle(offValue(0), onValue(17)):chain-mail]` Chain Mail (+1 Blessing of the Forge)
-`INPUT[toggle(offValue(0), onValue(2)):shield]` Shield
+Chain Mail:  16 (+1 Blessing of the Forge)
+- Disadvantage on Stealth
+Shield: 2
 
-`INPUT[toggle(offValue(0), onValue(1)):hammer]` Smith's Hammer 
-- Atk. Bonus / DC: 5 (str + prof)
-- Damage: 1d6 +3 Bldg.
+Smith's Hammer 
+- Atk. Bonus / DC: 4 (str + prof)
+- Damage: 1d6 + 2 Bldg.
 - also spellcasting focus
 
-AC: 19
 # Inventor
 Anhänger von Veridania
 
 # Moneten
-| Währung  | Betrag |
-| -------- | ------ |
-| Kupfer   | 5      |
-| Silber   | 2      |
-| Elektrum |        |
-| Gold     | 16     |
-| Platin   |        |
+Kupfer: 5
+Silber: 2
+Elektrum: 0
+Gold: 6
+Platin: 0

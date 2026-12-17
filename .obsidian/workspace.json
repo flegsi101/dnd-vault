@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "character-sheet/Stats.md",
+                "file": "character-sheet/Equipment.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Stats"
+              "title": "Equipment"
             }
           }
         ]
@@ -158,13 +158,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "character-sheet/Cantrips & Prepared Spells.md",
+                "file": "character-sheet/Equipment.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Cantrips & Prepared Spells"
+              "title": "Gliederung"
             }
           },
           {
@@ -199,11 +199,11 @@
   "active": "e70d3fddbcece3a2",
   "lastOpenFiles": [
     "character-sheet/Build.md",
-    "Notes.md",
     "character-sheet/Stats.md",
+    "character-sheet/Equipment.md",
+    "Notes.md",
     "Charakter Sheet.canvas",
     "character-sheet/Rholtur.md",
-    "character-sheet/Equipment.md",
     "character-sheet/Cantrips & Prepared Spells.md",
     "session-notes/004.md",
     "session-notes/003.md",
