@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e54f0e7ff5a6e35b",
+        "id": "5c94a82cc598602e",
         "type": "tabs",
         "children": [
           {
-            "id": "177d9cf880425079",
+            "id": "e70d3fddbcece3a2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "character-sheet/Stats.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Neuer Tab"
+              "title": "Stats"
             }
           }
         ]
@@ -59,7 +63,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "Suchen"
             }
           },
           {
@@ -192,34 +196,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "177d9cf880425079",
+  "active": "e70d3fddbcece3a2",
   "lastOpenFiles": [
-    "character-sheet/Cantrips & Prepared Spells.md",
-    "Charakter Sheet.canvas",
-    "Götter.md",
+    "character-sheet/Build.md",
+    "Notes.md",
     "character-sheet/Stats.md",
-    "character-sheet/Equipment.md",
+    "Charakter Sheet.canvas",
     "character-sheet/Rholtur.md",
-    "Die Geschichte.md",
-    "session-notes/001.md",
-    "session-notes/002.md",
+    "character-sheet/Equipment.md",
+    "character-sheet/Cantrips & Prepared Spells.md",
+    "session-notes/004.md",
     "session-notes/003.md",
+    "session-notes/002.md",
+    "session-notes/001.md",
+    "Die Geschichte.md",
+    "spells/level_0/Light.md",
+    "spells/level_1/Healing Word.md",
+    "spells/level_1/Cure Wounds.md",
+    "spells/level_0/Word of Radiance.md",
+    "spells/level_1/Searing Smite.md",
+    "spells/level_1/Magic Weapon.md",
+    "spells/level_1/Heat Metal.md",
+    "spells/level_0/Sacred Flame.md",
+    "spells/level_3/Mass Healing Word.md",
+    "spells/level_3",
+    "Götter.md",
     "session-notes/007.md",
     "session-notes/008.md",
-    "session-notes/004.md",
     "spells/level_2/Aid.md",
-    "spells/level_0/Light.md",
     "spells/level_0/Guidance.md",
-    "spells/level_0/Resistance.md",
-    "spells/level_0/Mending.md",
-    "spells/level_0/Word of Radiance.md",
-    "spells/level_0/Toll the Dead.md",
-    "spells/level_0/Thaumaturgy.md",
-    "spells/level_0/Spare the Dying.md",
-    "spells/level_0/Sacred Flame.md",
-    "spells/level_0/Word of Radiance 1.md",
-    "session-notes/005.md",
-    "Untitled.md",
     "Untitled.canvas",
     "Pasted image 20260313203603.png",
     "Pasted image 20260313203516.png",
@@ -232,7 +237,6 @@
     "Untitled.base",
     "session-notes",
     "character-sheet",
-    "spells/level_2",
-    "spells/level_1"
+    "spells/level_2"
   ]
 }

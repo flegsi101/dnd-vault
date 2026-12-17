@@ -1,0 +1,4 @@
+- Olli würfelt death saves
+- Kurze Zusammenfassung am Anfang vorlesen
+- Ab nächstes Abenteuer spielen wir die NSCs, die wir überreden uns zu helfen
+- 

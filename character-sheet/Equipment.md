@@ -13,8 +13,8 @@ hammer: 1
 - Damage: 1d6 +3 Bldg.
 - also spellcasting focus
 
-# Inventory
-Kristallsplitter (ca. 7cm)
+AC: 19
+# Inventor
 Anhänger von Veridania
 
 # Moneten
@@ -23,5 +23,5 @@ Anhänger von Veridania
 | Kupfer   | 5      |
 | Silber   | 2      |
 | Elektrum |        |
-| Gold     | 6      |
+| Gold     | 16     |
 | Platin   |        |
