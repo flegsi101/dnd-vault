@@ -1,0 +1,9 @@
+{
+  "id": "charactor",
+  "name": "Charactor",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Manage D&D characters in Obsidian.",
+  "author": "Alex",
+  "isDesktopOnly": false
+}
