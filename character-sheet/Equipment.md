@@ -1,8 +1,3 @@
----
-chain-mail: 17
-shield: 2
-hammer: 1
----
 # Armor / Weapons
 
 Chain Mail:  16 (+1 Blessing of the Forge)
