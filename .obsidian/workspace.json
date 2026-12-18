@@ -8,15 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "be4a5c0f7c88767f",
+            "id": "8660ea5ad7ed291d",
             "type": "leaf",
             "state": {
-              "type": "charactor-file-view",
-              "state": {
-                "file": "charactor-prototyp/Beispiel Charakter.md"
-              },
-              "icon": "swords",
-              "title": "Beispiel Charakter"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Neuer Tab"
             }
           }
         ]
@@ -194,17 +192,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "be4a5c0f7c88767f",
+  "active": "59beb9571734242f",
   "lastOpenFiles": [
-    "charactor-prototyp/Beispiel Codeblock.md",
+    "character-sheet/Stats.md",
+    "character-sheet/Equipment.md",
+    "Rholtur.md",
+    "character-sheet/Build.md",
     "charactor-prototyp/Beispiel Charakter.md",
+    "Die Geschichte.md",
+    "charactor-prototyp/Beispiel Codeblock.md",
     "charactor-prototyp",
     "Charakter Sheet.canvas",
-    "character-sheet/Equipment.md",
     "Unbenannt 1.md",
-    "Unbenannt.md",
-    "character-sheet/Build.md",
-    "character-sheet/Stats.md",
     "Notes.md",
     "character-sheet/Rholtur.md",
     "character-sheet/Cantrips & Prepared Spells.md",
@@ -212,7 +211,6 @@
     "session-notes/003.md",
     "session-notes/002.md",
     "session-notes/001.md",
-    "Die Geschichte.md",
     "spells/level_0/Light.md",
     "spells/level_1/Healing Word.md",
     "spells/level_1/Cure Wounds.md",
@@ -224,7 +222,6 @@
     "spells/level_3/Mass Healing Word.md",
     "spells/level_3",
     "Götter.md",
-    "session-notes/007.md",
     "Untitled.canvas",
     "Pasted image 20260313203603.png",
     "Pasted image 20260313203516.png",
